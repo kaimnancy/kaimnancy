@@ -1,5 +1,3 @@
-Hey, I'm **Nancy** — CS master's student and researcher working on trustworthy AI, explainable ML, and security.
-
 <br/>
 
 <sub>
@@ -8,7 +6,7 @@ Hey, I'm **Nancy** — CS master's student and researcher working on trustworthy
 <a href="https://github.com/kaimnancy/RCMD-GRID">RCMD-GRID</a>
 <br/>
 <b>Research</b>&nbsp;&nbsp;&nbsp;
-Explainable & adaptive ML for IoT security · AI safety evaluation
+Cyber Resilience . AI/ML 
 <br/>
 <b>Elsewhere</b>&nbsp;&nbsp;
 <a href="https://linkedin.com/in/nancykaim7">LinkedIn</a> ·
@@ -18,4 +16,3 @@ Explainable & adaptive ML for IoT security · AI safety evaluation
 
 <br/>
 
-<sub><code>while (curious) { build() }</code></sub>
