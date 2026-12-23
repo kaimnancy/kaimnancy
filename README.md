@@ -1,4 +1,4 @@
-<img src="./assets/vcr-banner.svg" alt="Nancy Kaim — BSc CS — ping to collab" width="100%" />
+<img src="./assets/vcr-banner.svg" alt="Nancy Kaim — BSc Computer Science — Maths minor — msg to collab" width="100%" />
 
 <br/>
 
