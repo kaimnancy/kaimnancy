@@ -1,11 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="Nancy Kaim" src="./assets/header-light.svg" width="100%" />
-  </picture>
-</p>
-
 
 <p align="center">
   <a href="https://linkedin.com/in/nancykaim7">LinkedIn</a>
