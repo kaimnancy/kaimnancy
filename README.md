@@ -9,7 +9,8 @@
 <br/>
 <b>Research</b>&nbsp;&nbsp;&nbsp;
 Cyber Resilience . AI/ML . Adaptive Systems 
-<br> (<a href="https://doi.org/10.1007/978-3-032-19684-2_19" title="Bridging Gaps in IoT Literature: A Thematic Categorization of Challenges and Resolutions (Springer)">pub1</a>,
-<a href="https://doi.org/10.1002/9781394417131.ch1" title="The Evolving Paradigm of IoT: A Systematic Literature Survey of Challenges, Solutions, and Emerging Technologies (Wiley)">pub2</a>)
+<br> 
+<a href="https://doi.org/10.1007/978-3-032-19684-2_19" title="Bridging Gaps in IoT Literature: A Thematic Categorization of Challenges and Resolutions (Springer)">publication 1</a> ·
+<a href="https://doi.org/10.1002/9781394417131.ch1" title="The Evolving Paradigm of IoT: A Systematic Literature Survey of Challenges, Solutions, and Emerging Technologies (Wiley)">publication 2</a>
 <br/>
 </sub>
