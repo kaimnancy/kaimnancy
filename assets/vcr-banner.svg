@@ -17,13 +17,14 @@
       fill: #F4F7FF;
     }
     .ticker {
-      animation: slideUp 9s cubic-bezier(0.76, 0, 0.24, 1) infinite;
+      animation: slideUp 12s cubic-bezier(0.76, 0, 0.24, 1) infinite;
     }
     @keyframes slideUp {
-      0%, 26% { transform: translateY(0px); }
-      33.33%, 59.33% { transform: translateY(-38px); }
-      66.66%, 92.66% { transform: translateY(-76px); }
-      100% { transform: translateY(-114px); }
+      0%, 19%   { transform: translateY(0px); }
+    25%, 44%  { transform: translateY(-38px); }
+    50%, 69%  { transform: translateY(-76px); }
+    75%, 94%  { transform: translateY(-114px); }
+    100%      { transform: translateY(-152px); }
     }
   </style>
 
