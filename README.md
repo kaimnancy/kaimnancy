@@ -1,6 +1,5 @@
 <img src="./assets/vcr-banner.svg" alt="Nancy Kaim — BSc Computer Science — Maths minor — msg to collab" width="100%" />
 
-<br/>
 
 <sub>
 <b>Building</b>&nbsp;&nbsp;&nbsp;
