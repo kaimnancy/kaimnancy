@@ -1,0 +1,46 @@
+<svg width="800" height="38" viewBox="0 0 800 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="viewport">
+      <rect width="800" height="38" />
+    </clipPath>
+    <pattern id="scanlines" width="800" height="4" patternUnits="userSpaceOnUse">
+      <rect width="800" height="2" fill="#00001A" fill-opacity="0.16" />
+    </pattern>
+  </defs>
+
+  <style>
+    .osd-text {
+      font-family: "Courier New", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      fill: #F4F7FF;
+    }
+    .ticker {
+      animation: slideUp 9s cubic-bezier(0.76, 0, 0.24, 1) infinite;
+    }
+    @keyframes slideUp {
+      0%, 26% { transform: translateY(0px); }
+      33.33%, 59.33% { transform: translateY(-38px); }
+      66.66%, 92.66% { transform: translateY(-76px); }
+      100% { transform: translateY(-114px); }
+    }
+  </style>
+
+  
+  <rect width="800" height="38" fill="#0B09B0" />
+
+  
+  <g clip-path="url(#viewport)">
+    <g class="ticker">
+      <text x="400" y="19" dy="0.35em" text-anchor="middle" class="osd-text">Nancy Kaim</text>
+      <text x="400" y="57" dy="0.35em" text-anchor="middle" class="osd-text">BSc CS</text>
+      <text x="400" y="95" dy="0.35em" text-anchor="middle" class="osd-text">ping to collab</text>
+      
+      <text x="400" y="133" dy="0.35em" text-anchor="middle" class="osd-text">Nancy Kaim</text>
+    </g>
+  </g>
+
+  
+  <rect width="800" height="38" fill="url(#scanlines)" />
+</svg>
