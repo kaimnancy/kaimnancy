@@ -4,14 +4,10 @@
 
 <sub>
 <b>Building</b>&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/kaimnancy/gauri-livestock-assistant">Gauri</a> ·
-<a href="https://github.com/kaimnancy/RCMD-GRID">RCMD-GRID</a>
+<a href="https://github.com/kaimnancy/gauri-livestock-assistant">Gauri : agentic livestock management system</a> ·
+<a href="https://github.com/kaimnancy/RCMD-GRID">RCMD-GRID: Real-time Counter-Manipulation Defense Grid</a>
 <br/>
 <b>Research</b>&nbsp;&nbsp;&nbsp;
-Trustworthy AI · Explainable &amp; adaptive ML for IoT security
+Cyber Resilience . AI/ML . Adaptive Systems 
 <br/>
-<b>Elsewhere</b>&nbsp;&nbsp;
-<a href="https://linkedin.com/in/nancykaim7">LinkedIn</a> ·
-<a href="https://instagram.com/nanseasons">Instagram</a> ·
-<a href="mailto:nancy.work.in@gmail.com">Email</a>
 </sub>
